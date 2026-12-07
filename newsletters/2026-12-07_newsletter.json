@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T04:24:44.001428",
+  "sections": [
+    {
+      "title": "\ud83e\udd16 AI & Machine Learning",
+      "summary": "Five new AI models were released this week: Amazon Ergo, Google MedGemma 2, MiniMax M4, Molmo 3, and ByteDance Seed TTS 3.0. Amazon released Erggo, its first open-weight model with 1.1 trillion parameters, built for coding and AI agents. Google released MedGemma 2, an advanced open model for healthcare. MiniMax M4, a 2.74-trillion-parameter model, scored 80 on a real-computer agent test. Molmo 3, from the Allen Institute for AI, understands the world in 3D. ByteDance Seed TTS 3.0 offers over 1,000 voices in 100+ languages, with voice cloning and emotion.",
+      "items": [
+        {
+          "title": "5 New AI Models Released This Week \u2014 December 2026",
+          "url": "https://www.youtube.com/watch?v=kpGuqwbPq-s",
+          "snippet": "1. Amazon Ergo \u2014 Amazon's first open-weight model, 1.1 trillion parameters, built for coding and AI agents, running at 400+ tokens per second. Free weights on Hugging Face, released 1 December 2026.\n2",
+          "score": 0.84619683
+        },
+        {
+          "title": "5 New Open Source AI Models Released This Week | Prostil Jain posted on the topic | LinkedIn",
+          "url": "https://www.linkedin.com/posts/prostil-jain_ai-opensourceai-aiforbusiness-activity-7517469746553004032-4ZnO",
+          "snippet": "Three big AI model launches in under a week. Most businesses don't need to switch to any of them yet. Here's what came out: - Meta released Muse Wonder on 12 Oct, its first frontier model, at $4 / $20",
+          "score": 0.8384153
+        },
+        {
+          "title": "New AI Models This Week: Haiku 5.5, Mistral Large 4, GLM 5.3 Fast",
+          "url": "https://llmgateway.io/blog/new-ai-models-this-week-2026-10-11",
+          "snippet": "| Released | Model | Family | Input / output price | Context | Notes |\n---------|\n| Oct 9 | Reka Edge 2603 | Reka | $0.10 / $0.10 | 16K | Small vision model with tool calling, via Reka AI |\n| Oct 8 | ",
+          "score": 0.83467656
+        },
+        {
+          "title": "New AI models released this week: the releases worth testing \u2014 FuturPulse",
+          "url": "https://futurpulse.mataroa.blog/blog/new-ai-models-released-this-week-the-releases-worth-testing",
+          "snippet": "FuturPulse\n\n# New AI models released this week: the releases worth testing\n\nPublished on\n\nFour notable AI releases landed between 13 and 17 October 2026: Reflection AI\u2019s 501B-parameter Beam, Liquid AI",
+          "score": 0.8342719
+        },
+        {
+          "title": "New AI Models This Week: Reflection Beam, Liquid d1-ultra, LFM2.5",
+          "url": "https://futurpulse.com/new-ai-models-released-this-week-the-releases-worth-testing",
+          "snippet": "## Which AI models were released this week?\n\nThe clearest answer is a split between general-purpose models and specialist systems. Beam is a downloadable text model for coding, reasoning, and agents: ",
+          "score": 0.8318272
+        }
+      ]
+    },
+    {
+      "title": "\ud83d\udcbb Software Development",
+      "summary": "New frameworks and libraries released include PyTorch 2.0, TensorFlow 2.x, JAX, Next.js 14, Bun, Cloudflare Workers AI, Hono, htmx 4.0, Laravel, Ruby on Rails 8.1.4, and KDE Frameworks 6.24. Notably, Hono is a small web application framework built on Web Standards, htmx 4.0 provides direct access to AJAX and other web technologies through HTML attributes, and KDE Frameworks 6.24 enhances Qt add-on libraries with improvements to file handling, user interface components, and Wayland support.",
+      "items": [
+        {
+          "title": "Tech Weekly: The 7 Biggest Developer News Stories You Missed This Week - DEV Community",
+          "url": "https://dev.to/shiva_shanker_k/tech-weekly-the-7-biggest-developer-news-stories-you-missed-this-week-393e",
+          "snippet": "### If you're a Full Stack Developer:\n\n- Bun on Windows removes platform barriers - worth experimenting\n- Overall theme: Developer experience is improving rapidly across the stack\n\n### If you're Job H",
+          "score": 0.78613067
+        },
+        {
+          "title": "Developer | Latest Developer News, Analysis & Events",
+          "url": "https://www.developer-tech.com",
+          "snippet": "23rd November 2026\n\nChip illustration as SiMa.ai has announced Palette 3.0, a software release for running concurrent physical AI models on a single chip within tight power limits.\n\n18th November 2026",
+          "score": 0.7226422105388686
+        },
+        {
+          "title": "Frameworks vs. Libraries vs. Packages: Choose the best one!",
+          "url": "https://datasciencedojo.com/blog/frameworks-libraries-and-packages",
+          "snippet": "### 1. AI and Machine Learning Frameworks\n\nNew AI-focused frameworks make it easier to build, train, and deploy models efficiently:\n\n- PyTorch 2.0 \u2013 A significant update to the popular deep learning l",
+          "score": 0.7013041
+        },
+        {
+          "title": "This Week in Net: Developer opportunities, new AI-driven programmers (and a bit of TCP) - Cloudflare TV",
+          "url": "https://cloudflare.tv/this-week-in-net/developer-opportunities-new-ai-driven-programmers-and-a-bit-of-tcp/AZE6x6wg",
+          "snippet": "Cloudflare TV\n\n# This Week in Net: Developer opportunities, new AI-driven programmers (and a bit of TCP)\n\nPresented by: John Graham-Cumming, Jo\u00e3o Tom\u00e9\n\nSeptember 12 @ 4:00 AM - 4:30 AM GMT+7\n\nWelcome ",
+          "score": 0.683807405182873
+        },
+        {
+          "title": "AI Developer News and More -- ADTmag",
+          "url": "https://adtmag.com/pages/topic-pages/ai.aspx?Page=2",
+          "snippet": "Nvidia has expanded its open physical AI platform with the introduction of Cosmos 3 Edge, a new world model designed to run directly on robots and other edge devices, while announcing that a group of ",
+          "score": 0.6665219516318894
+        }
+      ]
+    },
+    {
+      "title": "\u2601\ufe0f Cloud & Infrastructure",
+      "summary": "Kubernetes' default deployment strategy is rolling updates, which gradually replace old pods with new ones to ensure high availability and zero downtime. This method is fundamental for implementing CI/CD pipelines, as it allows for seamless service delivery even during frequent updates. The 1.19 update is scheduled for August 25 and focuses on sidecar integration, while the 1.20 release is planned as the last for the year, with future updates expected to follow a three-month cycle. Rolling updates are crucial for zero-downtime deployments and can be complemented by canary deployments for safe, incremental rollouts.",
+      "items": [
+        {
+          "title": "AWS, Azure, Google Cloud: Cloud news for this week | Rory Bernier posted on the topic | LinkedIn",
+          "url": "https://www.linkedin.com/posts/rorybernier_cloud-news-im-watching-this-week-activity-7386555734999744512-n30a",
+          "snippet": "\u2601\ufe0f Cloud news I'm watching this week: \u2022 AWS: Graviton4 + Trainium2 combo is showing real-world cost/perf wins on LLM fine-tuning. Teams are cutting training costs 20\u201340% by moving curated jobs to Trai",
+          "score": 0.84260434
+        },
+        {
+          "title": "AWS, Azure, and Google with HUGE news. You can't miss it or your cloud budget will suffer. This week's CSP updates reveal a troubling pattern. AWS Wins: EC2 Reserved Capacity sharing\u2026 | Victor Garcia | 10 comments",
+          "url": "https://www.linkedin.com/posts/victor-garcia-rubio_aws-azure-and-google-with-huge-news-you-activity-7363088411194224641--1-O",
+          "snippet": "Microsoft, AWS, and Google all made moves this week. Cloud Provider FinOps Updates: Microsoft dropped a bomb: Volume licensing prices going up 12%+ in November Enterprise Agreements losing their advan",
+          "score": 0.80685264
+        },
+        {
+          "title": "Rolling Updates in Kubernetes \u2014 Deployment Strategies",
+          "url": "https://www.kunalganglani.com/learning-paths/devops-engineer/do-deployment-strategies-rolling",
+          "snippet": "Rolling Updates are Kubernetes' default and most common strategy for updating applications without downtime. Instead of taking down all instances of your old application version and then bringing up a",
+          "score": 0.78199726
+        },
+        {
+          "title": "Understanding the Role of Kubernetes in DevOps",
+          "url": "https://jellyfish.co/library/devops/kubernetes",
+          "snippet": "1. A developer pushes code to the repository.\n2. The pipeline builds a Docker image from that code.\n3. Automated tests run against the image to catch problems early.\n4. The pipeline pushes the finishe",
+          "score": 0.7748498799228214
+        },
+        {
+          "title": "How Kubernetes Rolling Updates Work (Hands-On Deployment Demo) | Kubernetes | DevOps",
+          "url": "https://www.youtube.com/watch?v=2iKgnUZvsDM",
+          "snippet": "# How Kubernetes Rolling Updates Work (Hands-On Deployment Demo) | Kubernetes | DevOps\n\nRolling updates are the default deployment strategy in Kubernetes, but many engineers still struggle to understa",
+          "score": 0.7705096045878863
+        }
+      ]
+    },
+    {
+      "title": "\ud83d\ude80 Startups & Tech Industry",
+      "summary": "This week in tech, Microsoft unveiled its next-gen in-house AI chip Maia 200, while Nvidia invested $2B into GPU-cloud partner CoreWeave. Perplexity signed a $750M / 3-year Azure deal with Microsoft, and Dow announced 4,500 job cuts leveraging AI/automation. EU regulators opened proceedings to guide Google on DMA compliance, and China conditionally approved DeepSeek to buy Nvidia H200 chips. Amazon is in talks to invest up to $50B in OpenAI, and Amazon confirmed 16,000 corporate job cuts as part of its restructuring. The semiconductor market saw competition with Groq's LPU architecture and AMD expanding MI300X availability. A major cloud provider acquired a developer tools startup for AI-assisted database query optimization, and a Series B round of $85M closed for an AI-powered compliance monitoring company.",
+      "items": [
+        {
+          "title": "India\u2019s Bold $1.1B Venture Capital Fund Revolutionizes Deep Tech Startup Funding for 2025 | Technology AI News | CryptoRank.io",
+          "url": "https://cryptorank.io/news/feed/3842b-india-state-backed-venture-capital-fund",
+          "snippet": "IT Minister Ashwini Vaishnaw highlighted the program\u2019s evolution during Saturday\u2019s announcement. He presented data showing India\u2019s startup count surged from under 500 in 2016 to over 200,000 today. Re",
+          "score": 0.8546422
+        },
+        {
+          "title": "India's tech startup funding drops 18% in FY26 as late-stage deals slump: Tracxn",
+          "url": "https://www.fortuneindia.com/startups-news/indias-tech-startup-funding-drops-18-in-fy26-as-late-stage-deals-slump-tracxn/132048",
+          "snippet": "ADVERTISEMENT\n\nIndian technology startups' total fundraise declined by 18% to $11.7 billion in 2025-26, market intelligence firm Tracxn said on Wednesday.\n\nThe technology startups had raised $14.3 bil",
+          "score": 0.8543177212401402
+        },
+        {
+          "title": "Tech startup funding rises despite fewer deals | LinkedIn",
+          "url": "https://www.linkedin.com/news/story/tech-startup-funding-rises-despite-fewer-deals-8673713",
+          "snippet": "Tech startups in India raised $10.3 billion in the first nine months of 2026, up 7% from a year earlier, a latest Tracxn report reveals. However, fewer companies are getting funded, indicating that in",
+          "score": 0.8524967845741251
+        },
+        {
+          "title": "Tech Startup Funding News | September, 2026 (STARTUP EDITION)",
+          "url": "https://blog.mean.ceo/tech-startup-funding-news-september-2026",
+          "snippet": "Yet founders should not confuse U.S. dominance with a requirement to build only for America. India became one of the top three global destinations for tech startup funding in 2025. Seedscope cites rou",
+          "score": 0.8473898916460116
+        },
+        {
+          "title": "entrackr indian startup news funding",
+          "url": "https://www.instagram.com/popular/entrackr-indian-startup-news-funding",
+          "snippet": "### @capital__central\n\nHere it is:\n\nFounders chase funding.\nInvestors chase sectors.\nMost founders don\u2019t actually know where Indian VCs are writing cheques in 2025.\nHere\u2019s the data.\n\n1. Fintech \u2014 $2.8",
+          "score": 0.8436689106736254
+        }
+      ]
+    },
+    {
+      "title": "\ud83d\udcf1 Products & Gadgets",
+      "summary": "According to the sources, smartphone gadget reviews trending prominently feature high-quality cameras, fast processors, long-lasting batteries, and advanced security features like face recognition and fingerprint sensors. Reviews also highlight the benefits of 5G support and fast charging, while noting drawbacks such as expensive flagship models, fragile screens, frequent updates that may slow older devices, costly battery replacements, and the confusion caused by too many similar models. The sources also mention the importance of considering specific needs, evaluating specifications, and assessing additional features when choosing a gadget.",
+      "items": [
+        {
+          "title": "Tech Wrap This Week: MSI, OPPO to launch new products, Chrome rolls out update - CNBC TV18",
+          "url": "https://www.cnbctv18.com/technology/tech-wrap-this-week-msi-oppo-to-launch-new-products-chrome-rolls-out-update-ws-l-19883708.htm/amp",
+          "snippet": "Tech companies rolled out several updates and launches this week across devices, software and AI tools. From new laptops in India to changes in browsers and smartphones, the focus remains on improving",
+          "score": 0.80193585
+        },
+        {
+          "title": "Week\u2019s Top Tech Product Launches & Buyer Guide",
+          "url": "https://thebusinesslegacy.com/weeks-top-tech-product-launches-and-what-consumers-should-know",
+          "snippet": "## Conclusion\n\nThis week\u2019s latest tech product launches 2026 reveal a strong shift toward intelligent devices and immersive experiences. From AI-powered hubs that centralize your digital life to AR gl",
+          "score": 0.791712975036422
+        },
+        {
+          "title": "Apple Launched 5 New Products This Week: Here Are The Key Details",
+          "url": "https://www.news18.com/photogallery/tech/apple-launched-5-new-products-this-week-here-are-the-key-details-9945585.html",
+          "snippet": "2/5\n\niPad Air M4 launch\n\nApple has launched the iPad Air M4 along with the iPhone 17e version on Monday with more expected to be announced over the 24 to 48 hours. The iPad Air M4 pretty much looks li",
+          "score": 0.786202592515626
+        },
+        {
+          "title": "Best New Gadgets Launched This Week: AI Smartwatch, Dell Laptops and More",
+          "url": "https://www.mapsofindia.com/my-india/technology/best-new-gadgets-launched-this-week-ai-smartwatch-dell-laptops-and-more",
+          "snippet": "This week's biggest tech launches include the Samsung Galaxy Watch Ultra 2, an AI-powered smartwatch with a genuinely huge battery upgrade, alongside Dell's newest XPS 13 configurations rolling out wi",
+          "score": 0.7854992692409539
+        },
+        {
+          "title": "This week in tech: Shop deals, a new Bose launch and more - ABC News",
+          "url": "https://abcnews.com/GMA/Shop/tech-deals-sales-launches/story?id=129109747",
+          "snippet": "## New and notable tech launches\n\n- Fresh for spring, Bose has launched a new colorway: Sunset Peach. Products available in the bold new shade include the popular Soundlink Flex portable speaker, the ",
+          "score": 0.7851135628448229
+        }
+      ]
+    },
+    {
+      "title": "\ud83c\udf93 Learning & Career",
+      "summary": "The trending tech courses in 2026 include \"Introduction to Artificial Intelligence\" on Coursera, \"Google IT Support Professional Certificate,\" \"Python for Everybody\" on Coursera, \"Blockchain Basics\" on LinkedIn Learning, and \"Introduction to Data Science\" on IBM (edX). Additionally, Simplilearn offers \"Generative AI for Beginners\" as part of their SkillUp program. These courses cover a range of topics from AI and programming to blockchain technology and data science, reflecting the growing demand for tech skills in various industries.",
+      "items": [
+        {
+          "title": "Four Trends Shaping the Future of Tech Careers in 2025 \u2014 Build With PATH",
+          "url": "https://www.buildwithpath.org/education-corner/four-trends-shaping-tech-in-2025",
+          "snippet": "### Trend 1: AI Is Becoming a Baseline Skill, Not a Specialty\n\nAI is no longer a niche career track. It is becoming embedded across roles in engineering, security, product, sales engineering, operatio",
+          "score": 0.8472108
+        },
+        {
+          "title": "Unlock Your Tech Career in 2025: Top Trends & In-Demand Skills",
+          "url": "https://www.oliverparks.com/technology/unlock-your-tech-career-navigating-the-top-trends-in-2025",
+          "snippet": "- Cybersecurity: With increasing digital threats, cybersecurity remains a top priority for all organizations. Experts in threat intelligence, DevSecOps, and cloud security are essential to protect sen",
+          "score": 0.8348113
+        },
+        {
+          "title": "Tech Job Market 2025: Latest Trends & High-Demand Careers",
+          "url": "https://www.interactive-cv.com/en/blog/tech-job-market-2025",
+          "snippet": "Software developers continue leading growth projections. The U.S. Bureau of Labor Statistics projects 17% growth from 2023-2033 for software developers, quality assurance analysts, and testers - much ",
+          "score": 0.83250916
+        },
+        {
+          "title": "Tech Career Decoded #16: Tech trends 2025",
+          "url": "https://www.linkedin.com/pulse/tech-career-decoded-16-6-technology-trends-watch-out-2025-krk9f",
+          "snippet": "\"Although demand may be a bit lower than last year, development remains the most sought-after profile, representing roughly 35-40% of the tech sector in Europe. We\u2019ve seen peaks as high as 42% in the ",
+          "score": 0.8017807
+        },
+        {
+          "title": "State of Tech 2025: Key Trends & Opportunities",
+          "url": "https://bootcamp.sjsu.edu/blog/state-of-tech",
+          "snippet": "Machine Learning Engineer: Designs and builds intelligent systems that learn from data.\n Cloud Engineer: Manages and optimizes cloud computing infrastructure.\n Data Scientist: Uncovers valuable insigh",
+          "score": 0.8005361
+        }
+      ]
+    }
+  ]
+}
