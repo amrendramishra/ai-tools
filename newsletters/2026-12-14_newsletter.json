@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T10:55:06.448465",
+  "sections": [
+    {
+      "title": "\ud83e\udd16 AI & Machine Learning",
+      "summary": "This week saw significant AI model releases, including Google's Gemini 4 Live, which is more than 3x faster than Gemini 3.8 Live, starting speech in 0.39 seconds, and scores 79.6% on Tau Voice v2. Additionally, Google released MedGemma 2 and CellGemma, the latter predicting how human cells respond to drugs. Other notable releases include Alibaba's Qwen4-35B-A3B, the first Qwen4 model, and Amazon's Ergo with 1.1 trillion total and 55 billion active parameters. The sources also mention that this week had one of the busiest release weeks of the year, with major models from various companies including Open AI, Tencent, Moonshot, Baidu, and Meituan.",
+      "items": [
+        {
+          "title": "New AI Models This Week \u2014 GPT-6 Cyber, Images 2.6, Tencent Hy4 & More",
+          "url": "https://www.youtube.com/watch?v=ooe-w3IMLTU",
+          "snippet": "# New AI Models This Week \u2014 GPT-6 Cyber, Images 2.6, Tencent Hy4 & More\nThis was one of the biggest AI release weeks of the year. OpenAI shipped a security model and a new image generator. Tencent, Mo",
+          "score": 0.8392076
+        },
+        {
+          "title": "AI models shipped this week: Qwen4, Amazon Ergo and Gemini 4 Live | MLQ.ai",
+          "url": "https://www.mlq.ai/news/ai-models-shipped-this-week-qwen4-amazon-ergo-and-gemini-4-live",
+          "snippet": "# AI models shipped this week: Qwen4, Amazon Ergo and Gemini 4 Live\n- Amazon's Ergo has 1.1 trillion total and 55 billion active parameters and costs $1/$3 per million input/output tokens on Bedrock [",
+          "score": 0.83866305074878
+        },
+        {
+          "title": "This week in AI models: GPT-6 Sol, GPT-6 Luna, Claude Opus 5.5 +3 more \u2022 Buttondown",
+          "url": "https://buttondown.com/llmdrops/archive/this-week-in-ai-models-gpt-6-sol-gpt-6-luna",
+          "snippet": "# This week in AI models: GPT-6 Sol, GPT-6 Luna, Claude Opus 5.5 +3 more\n## What each of this week\u2019s 6 new AI models changed, with the numbers and their sources, and which lines could ship next.\nWhat ",
+          "score": 0.816797810388669
+        },
+        {
+          "title": "The biggest AI stories this week \u2014 OpenAI\u2019s $500B valuation, Meta\u2019s privacy backlash and more | Tom's Guide",
+          "url": "https://www.tomsguide.com/ai/the-biggest-ai-stories-this-week-openais-usd500b-valuation-metas-privacy-backlash-and-more",
+          "snippet": "# The biggest AI stories this week \u2014 OpenAI\u2019s $500B valuation, Meta\u2019s privacy backlash and more\nHere's the top AI news from the last seven days\n\nAI is accelerating on every front. This week alone we s",
+          "score": 0.8098782
+        },
+        {
+          "title": "New AI Releases Daily \u2014 Models, Tools & Papers | AI/TLDR",
+          "url": "https://ai-tldr.dev",
+          "snippet": "# AI/TLDR \u2014 every new AI model, tool, repo & paper\n## What AI shipped today?\nOpenAI's openai/math repo now has a manuscript that claims to prove the abc conjecture, part of 12 new papers that also tar",
+          "score": 0.8076809815225648
+        }
+      ]
+    },
+    {
+      "title": "\ud83d\udcbb Software Development",
+      "summary": "The sources indicate that new frameworks and libraries were released in 2025 and 2026. In 2025, Vue 4 was released, bringing the Composition API and improved reactivity system. In 2026, KDE Frameworks 6.24 was released with enhancements to several components, and Ruby on Rails version 8.1.4 was also released. Additionally, Next.js 14 and Bun were introduced as new web development tools. The sources do not provide a definitive answer for 2026 beyond these releases.",
+      "items": [
+        {
+          "title": "Tech Weekly: The 7 Biggest Developer News Stories You Missed This Week - DEV Community",
+          "url": "https://dev.to/shiva_shanker_k/tech-weekly-the-7-biggest-developer-news-stories-you-missed-this-week-393e",
+          "snippet": "# 1. \ud83d\ude80 Next.js 15.1 Goes Stable with React 19 Support\nReal talk: If you're still on Next.js 14, this is your green light to upgrade. The migration tools are solid, and the performance improvements are",
+          "score": 0.78613067
+        },
+        {
+          "title": "Top JavaScript Libraries and Frameworks in 2025: What You - Toxigon",
+          "url": "https://www.toxigon.com/top-javascript-libraries-and-frameworks-in-2025",
+          "snippet": "# React: The Evergreen Champion\n`import React from 'react'; function App() { return ( Hello, React in 2025! ); } export default App; Vue 4: The Progressive Framework Next up, we've got Vue.js, which h",
+          "score": 0.684053
+        },
+        {
+          "title": "Frameworks vs. Libraries vs. Packages: Choose the best one!",
+          "url": "https://datasciencedojo.com/blog/frameworks-libraries-and-packages",
+          "snippet": "# Integration Techniques: Managing Multiple Libraries and Packages\n## 5. Monitor Security Risks\n- Check for official security patches and apply updates promptly.\n- Avoid unmaintained libraries with ou",
+          "score": 0.6827102398912508
+        },
+        {
+          "title": "Developer | Latest Developer News, Analysis & Events",
+          "url": "https://www.developer-tech.com",
+          "snippet": "Person using an iPhone mobile device as LLMs For All has released Millie 2, a family of 177-billion-parameter language models built to run directly on phones.\n\n9th December 2026\n\nPower sparks as SHARD",
+          "score": 0.6733997395456334
+        },
+        {
+          "title": "T.C Barman on Facebook: \"\ud83d\udd25 **This Week's Top Developer & Coding Tech Insights** Welcome to your essential weekly technical br\u2026\"",
+          "url": "https://www.facebook.com/TCBarmancom/posts/-this-weeks-top-developer-coding-tech-insightswelcome-to-your-essential-weekly-t/1472579475003724",
+          "snippet": "# T.C Barman on Facebook: \"\ud83d\udd25 This Week's Top Developer & Coding Tech Insights Welcome to your essential weekly technical br\u2026\"\n\n\ud83d\udd25 This Week's Top Developer & Coding Tech Insights\n\nWelcome to your essen",
+          "score": 0.6710877117732954
+        }
+      ]
+    },
+    {
+      "title": "\u2601\ufe0f Cloud & Infrastructure",
+      "summary": "Kubernetes updates typically use the rolling update strategy to minimize downtime. This strategy gradually replaces old pods with new ones, ensuring that some instances of the application are always available. The default deployment strategy in Kubernetes, rolling updates are configured by setting the update strategy to \"RollingUpdate\" in the Deployment manifest. This method allows Kubernetes to bring up new pods, check their health, and retire old ones gradually. This approach is particularly useful for stateless web apps and APIs, where a gradual swap carries little risk. The sources also mention that DevOps teams should meticulously strategize updates to maintain compatibility and functionality, especially in managed Kubernetes environments like EKS, AKS, and GKE.",
+      "items": [
+        {
+          "title": "AWS, Azure, Google Cloud: Cloud news for this week | Rory Bernier posted on the topic | LinkedIn",
+          "url": "https://www.linkedin.com/posts/rorybernier_cloud-news-im-watching-this-week-activity-7386555734999744512-n30a",
+          "snippet": "# AWS, Azure, Google Cloud: Cloud news for this week\n\u2601\ufe0f Cloud news I'm watching this week: \u2022 AWS: Graviton4 + Trainium2 combo is showing real-world cost/perf wins on LLM fine-tuning. Teams are cutting",
+          "score": 0.8406518
+        },
+        {
+          "title": "Understanding the Role of Kubernetes in DevOps",
+          "url": "https://jellyfish.co/library/devops/kubernetes",
+          "snippet": "# Integrating Kubernetes into CI/CD pipelines\n1. A developer pushes code to the repository.\n2. The pipeline builds a Docker image from that code.\n3. Automated tests run against the image to catch prob",
+          "score": 0.7687332
+        },
+        {
+          "title": "Zero-Downtime Rolling Updates & Rollbacks - Kubernetes (K8s) Basics | DevOps Zero to Hero | DevOps Zero to Hero",
+          "url": "https://devops01.vercel.app/en/courses/kubernetes-basics/12-rolling-updates",
+          "snippet": "# Zero-Downtime Rolling Updates & Rollbacks\n## Step 1: Configure the Strategy\nEvery production Deployment should explicitly set its update strategy:\n\nyaml\n\nCopy\n\napiVersion: apps/v1 kind: Deployment m",
+          "score": 0.7679380658855239
+        },
+        {
+          "title": "Rolling Updates in Kubernetes \u2014 Deployment Strategies",
+          "url": "https://www.kunalganglani.com/learning-paths/devops-engineer/do-deployment-strategies-rolling",
+          "snippet": "Rolling Updates are Kubernetes' default and most common strategy for updating applications without downtime. Instead of taking down all instances of your old application version and then bringing up a",
+          "score": 0.7617193736762699
+        },
+        {
+          "title": "How Kubernetes Rolling Updates Work (Hands-On Deployment Demo) | Kubernetes | DevOps",
+          "url": "https://www.youtube.com/watch?v=2iKgnUZvsDM",
+          "snippet": "# How Kubernetes Rolling Updates Work (Hands-On Deployment Demo) / Kubernetes / DevOps\nRolling updates are the default deployment strategy in Kubernetes, but many engineers still struggle to understan",
+          "score": 0.7439292195994642
+        }
+      ]
+    },
+    {
+      "title": "\ud83d\ude80 Startups & Tech Industry",
+      "summary": "This week in tech, Apple unveiled its first foldable phone, the iPhone Duo, marking a significant entry into the foldable era. The AI compute race intensified with major acquisitions and strategic moves, including Nvidia's $12.9 billion acquisition of Hugging Face and Anthropic securing $35 billion in compute capacity. Additionally, concerns over the hidden costs of the AI boom and cybersecurity threats related to AI were highlighted, with cybersecurity stocks rallying due to fears of AI-driven cyber threats.",
+      "items": [
+        {
+          "title": "India Startup Funding Surge: New Hubs, $500M+ Investments, Deep\u2011Tech Push | Legal Suvidha",
+          "url": "https://legalsuvidha.com/latest-updates/india-startup-funding-surge-new-hubs-500m-investments-deep-tech-push-081226",
+          "snippet": "Startup And Fundraising 8 December 2026\n\n# India Startup Funding Surge: New Hubs, $500M+ Investments, Deep\u2011Tech Push\n\nIndia's startup ecosystem is heating up with several big investments: India Accele",
+          "score": 0.8502201
+        },
+        {
+          "title": "India's tech startup funding drops 18% in FY26 as late-stage deals slump: Tracxn",
+          "url": "https://www.fortuneindia.com/startups-news/indias-tech-startup-funding-drops-18-in-fy26-as-late-stage-deals-slump-tracxn/132048",
+          "snippet": "ADVERTISEMENT\n\nIndian technology startups' total fundraise declined by 18% to $11.7 billion in 2025-26, market intelligence firm Tracxn said on Wednesday.\n\nThe technology startups had raised $14.3 bil",
+          "score": 0.8475991963503348
+        },
+        {
+          "title": "Tech startup funding rises despite fewer deals | LinkedIn",
+          "url": "https://www.linkedin.com/news/story/tech-startup-funding-rises-despite-fewer-deals-8673713",
+          "snippet": "# Tech startup funding rises despite fewer deals\nTech startups in India raised $10.3 billion in the first nine months of 2026, up 7% from a year earlier, a latest Tracxn report reveals. However, fewer",
+          "score": 0.8379556164022728
+        },
+        {
+          "title": "Tech Nova Daily | AI, Startup, Business & Tech News India on Instagram: \"INDIAN STARTUP FUNDING IS BACK! 826% JUMP \ud83d\ude80\ud83c\uddee\ud83c\uddf3 Pichle week 31.3 Million tha, is week 290 Million! 23 \u2026\"",
+          "url": "https://www.instagram.com/reel/DgCF0IICSee",
+          "snippet": "EARLY-STAGE:\nHumyn Labs: 47 Million Series A, Bengaluru\nBharat Semi: 24 Million seed, semiconductor\nHenfruit: 15 Million Series A, branded eggs\nShree Anandhaas: 110 Crore, sweets aur snacks chain\nFate",
+          "score": 0.8340543943797715
+        },
+        {
+          "title": "India Ranks 3rd Globally in Tech Startup Funding in H1 2025",
+          "url": "https://www.theindustryoutlook.com/startups/news/india-ranks-3rd-globally-in-tech-startup-funding-in-h1-2025-nwid-13469.html",
+          "snippet": "Follow Us\n\nIndia ranked as the third largest nation for Tech Startup funding in the world for the first half of 2025. Although there has been a slowdown in venture capital investment in recent years, ",
+          "score": 0.832493036592261
+        }
+      ]
+    },
+    {
+      "title": "\ud83d\udcf1 Products & Gadgets",
+      "summary": "The trending smartphone gadget reviews highlight the Vivo X500, Infinix GT 50 Pro 5G, Tecno Pova 8 Pro, and Oppo Find X10 Pro Max as top picks, emphasizing their photography, gaming, quirky features, and nearly flawless performance respectively. Recent reviews include the Oppo K14 Plus, OnePlus 15R, and iPhone 18 Pro Max, showcasing big batteries, brilliant displays, and refined iPhones. The latest reviews also focus on the integration of AI, multi-lens cameras, and flexible screens in modern smartphones, alongside the popularity of wearable devices like smartwatches and earbuds.",
+      "items": [
+        {
+          "title": "From iPhone 17e to MacBook Neo, here are the 7 new products Apple launched this week",
+          "url": "https://gadgetsnow.indiatimes.com/mobiles/from-iphone-17e-to-macbook-neo-here-are-the-7-new-products-apple-launched-this-week/articleshow/129229424.cms",
+          "snippet": "# From iPhone 17e to MacBook Neo, here are the 7 new products Apple launched this week\n## M4 iPad Air bumps RAM to 12GB and adds Wi-Fi 7 without raising the price\nAlso announced on Monday, the new iPa",
+          "score": 0.7879312
+        },
+        {
+          "title": "Launched This Week: Samsung P7 Wanderer, Fujifilm instax mini Evo 2 and 5 more devices to look for - India Today",
+          "url": "https://www.indiatoday.in/technology/features/story/launched-this-week-samsung-p7-wanderer-fujifilm-instax-mini-evo-2-and-5-more-devices-to-look-for-3059170-2026-12-11",
+          "snippet": "# Launched This Week: Samsung P7 Wanderer, Fujifilm instax mini Evo 2 and 5 more devices to look for\n## From air purifiers and big-battery phones to portable SSDs and an instant camera, this week's la",
+          "score": 0.7648170239990961
+        },
+        {
+          "title": "In-depth Tech Reviews | Beebom Gadgets",
+          "url": "https://gadgets.beebom.com/reviews",
+          "snippet": "background\n\n# Reviews\n\nTrending\n\nVivo X500 Review: A Polished Photography-First PhoneInfinix GT 50 Pro 5G Review: An Expensive Treat for Mobile GamersTecno Pova 8 Pro Review: Quirky, Capable, and Surp",
+          "score": 0.7629543
+        },
+        {
+          "title": "Tech Wrap This Week: Xiaomi 18 Series, Lava Smart 4 Pro and Dell XPS 16 Launched",
+          "url": "https://www.thinkwithniche.com/blogs/news/tech-wrap-this-week-xiaomi-18-series-lava-smart-4-pro-and-dell-xps-16-launched",
+          "snippet": "# Tech Wrap This Week: Xiaomi 18 Series, Lava Smart 4 Pro and Dell XPS 16 Launched\nNews Synopsis\n\nThis week's technology highlights include Xiaomi 18 flagship smartphones, Oppo Reno 17 series, Lava Sm",
+          "score": 0.7381456281672896
+        },
+        {
+          "title": "Tech Wrap This Week: MSI, OPPO to launch new products, Chrome rolls out update - CNBC TV18",
+          "url": "https://www.cnbctv18.com/technology/tech-wrap-this-week-msi-oppo-to-launch-new-products-chrome-rolls-out-update-ws-l-19883708.htm/amp",
+          "snippet": "Tech companies rolled out several updates and launches this week across devices, software and AI tools. From new laptops in India to changes in browsers and smartphones, the focus remains on improving",
+          "score": 0.7307590375747139
+        }
+      ]
+    },
+    {
+      "title": "\ud83c\udf93 Learning & Career",
+      "summary": "According to the sources, trending free online tech courses in 2026 include \"Introduction to Artificial Intelligence\" on Coursera, \"Python for Everybody\" by the University of Michigan, and various courses offered by big tech companies like Google, Microsoft, Amazon, and more, which provide over 10,000 free tech courses. Additionally, platforms like freeCodeCamp offer a \"Responsive Web Design Certification,\" and Cisco Networking Academy provides an \"Introduction to Cybersecurity.\" These courses cover a range of topics from AI and programming to web design and cybersecurity, many of which offer optional paid certificates.",
+      "items": [
+        {
+          "title": "Tech Career Decoded #16: Tech trends 2025",
+          "url": "https://www.linkedin.com/pulse/tech-career-decoded-16-6-technology-trends-watch-out-2025-krk9f",
+          "snippet": "# Tech Career Decoded #16: 6 technology trends to watch out for in 2025\n## 2025 technology trends based on expert insights\n\"By 2025, the top tech roles in demand are projected to be AI and Machine Lea",
+          "score": 0.8321002
+        },
+        {
+          "title": "Tech Job Market 2025: Latest Trends & High-Demand Careers",
+          "url": "https://www.interactive-cv.com/en/blog/tech-job-market-2025",
+          "snippet": "# Tech Job Market 2025: Key Statistics\nSoftware developers continue leading growth projections. The U.S. Bureau of Labor Statistics projects 17% growth from 2023-2033 for software developers, quality ",
+          "score": 0.8231012839475058
+        },
+        {
+          "title": "Tech Career Decoded #17: 2025 L&D trends",
+          "url": "https://www.linkedin.com/pulse/tech-career-decoded-17-learning-development-trends-2025-hnxof",
+          "snippet": "# Tech Career Decoded #17: Learning & development trends in tech for 2025\n## \ud83d\ude80The most in-demand skills for tech professionals in 2025\nWhether you're looking to advance your own career or develop your",
+          "score": 0.8205278247621135
+        },
+        {
+          "title": "Unlock Your Tech Career in 2025: Top Trends & In-Demand Skills",
+          "url": "https://www.oliverparks.com/technology/unlock-your-tech-career-navigating-the-top-trends-in-2025",
+          "snippet": "# Unlock Your Tech Career: Navigating the Top Trends in 2025\n## Hot Skills, High Demand: Where the Jobs Are\nThe demand for tech talent remains strong, but certain skills are particularly sought after.",
+          "score": 0.8084309024271044
+        },
+        {
+          "title": "10 Best Trending Free Online Courses In 2026 | Academia Mag",
+          "url": "https://academiamag.com/student-guide/trending-free-online-courses-in-2026",
+          "snippet": "From beginner programs to advanced specialties, these courses are shaping careers and helping individuals stay competitive in fast-changing industries.\n\n### 1. Introduction to Artificial Intelligence ",
+          "score": 0.7794897
+        }
+      ]
+    }
+  ]
+}
