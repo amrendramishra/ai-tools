@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T03:03:05.905520",
+  "sections": [
+    {
+      "title": "\ud83e\udd16 AI & Machine Learning",
+      "summary": "This week, major AI companies including Anthropic, Meta, Google, and OpenAI released competing model updates, with Anthropic announcing Claude Fable 5.1 and Mythos 5.1 on Tuesday, Meta's Muse Spark 1.3 on Wednesday, Google's Gemini 3.8 Flash on the same day, and OpenAI's GPT-6 Astra on Thursday. The rapid release pace is attributed to intense competition for market share in the AI industry, which Gartner projects will be $2.59 trillion worth of AI spending this year, a 47% increase over 2025.",
+      "items": [
+        {
+          "title": "New AI models this week: dated releases from vendor pages",
+          "url": "https://ai-atlas-tools.com/model-releases",
+          "snippet": "# New AI models this week and this month\n## OpenAI: dated releases\nSep 10, 2026OpenAIGPT-Live 1  \ngpt-live-1New modelAPI changelog: full-duplex voice model, generally available in the API. Source \u2197\n\nS",
+          "score": 0.83031917
+        },
+        {
+          "title": "AI Labs Release Competing Models This Week Amid Industry 'Model Fatigue' | Gate \u0db4\u0dd4\u0dc0\u0dad\u0dca | Gate News",
+          "url": "https://www.gate.com/si/news/detail/META/ai-labs-release-competing-models-this-week-amid-industry-model-fatigue-24057306",
+          "snippet": "Major AI companies including Anthropic, Meta, Google, and OpenAI released competing model updates this week, creating what industry observers call 'model fatigue' among users. Anthropic announced Clau",
+          "score": 0.8195169719359399
+        },
+        {
+          "title": "Multiple AI Models Released This Week; Nvidia Acquires Hugging Face for $12.9B | Gate \u0db4\u0dd4\u0dc0\u0dad\u0dca | Gate News",
+          "url": "https://www.gate.com/si/news/detail/multiple-ai-models-released-this-week-nvidia-acquires-hugging-face-for-129b-24057285",
+          "snippet": "According to CNBC, AI labs including OpenAI, Anthropic, Meta and Google released multiple new models this week. On Tuesday, Anthropic launched Claude Fable 5.1 and Claude Mythos 5.1. Meta announced Mu",
+          "score": 0.8162856160678754
+        },
+        {
+          "title": "This week in AI models: GPT-6 Sol, GPT-6 Luna, Claude Opus 5.5 +3 more \u2022 Buttondown",
+          "url": "https://buttondown.com/llmdrops/archive/this-week-in-ai-models-gpt-6-sol-gpt-6-luna",
+          "snippet": "# This week in AI models: GPT-6 Sol, GPT-6 Luna, Claude Opus 5.5 +3 more\n## What each of this week\u2019s 6 new AI models changed, with the numbers and their sources, and which lines could ship next.\nWhat ",
+          "score": 0.8037546178835357
+        },
+        {
+          "title": "AI News This Week: The 18 Biggest Stories (July 26) | Unrot AI",
+          "url": "https://www.unrot.co/blogs/ai-news-this-week-july-26-2026",
+          "snippet": "# AI News This Week: July 20-26, 2026\nFive AI labs shipped this week, Grok quietly walked into Microsoft Excel, and Oracle told 30,000 employees their jobs were funding the AI boom rather than survivi",
+          "score": 0.8031738
+        }
+      ]
+    },
+    {
+      "title": "\ud83d\udcbb Software Development",
+      "summary": "The sources indicate several new frameworks and libraries have been released or updated. Notably, livekit-server-sdk@2.18.0 added a unified convenience method for egress, while oci-typescript-sdk@v2.139.22.139.2 introduced support for creating databases with additional input fields. SvelteKit@2.70.3 fixed a dependency reading issue, and react-router@v12.67.0 made changes to upload and validation rules. Additionally, Python ETL tools like Airflow 3.4.0 and Dagster 1.13.30 were released, and new Python libraries such as Morphik for multimodal document intelligence were introduced.",
+      "items": [
+        {
+          "title": "#softwareengineering #cybersecurity #aiengineering #devops #developertools #technews #devtactics | Devtactics.net",
+          "url": "https://www.linkedin.com/posts/softwareengineering-cybersecurity-aiengineering-activity-7493642468639514624-vw9t",
+          "snippet": "\ud83d\ude80 Weekly IT News A few things caught our attention this week from faster builds in Next.js to new standards for AI agents and growing security risks around agentic development. Here are 4 updates wort",
+          "score": 0.7613611
+        },
+        {
+          "title": "T.C Barman on Facebook: \"\ud83d\udd25 **Top 5 Developer & Coding Tech Breakthroughs This Week!** \ud83d\udd25 Stay ahead of the curve with our cura\u2026\"",
+          "url": "https://www.facebook.com/TCBarmancom/posts/-top-5-developer-coding-tech-breakthroughs-this-week-stay-ahead-of-the-curve-wit/1468052618789743",
+          "snippet": "# T.C Barman on Facebook: \"\ud83d\udd25 Top 5 Developer & Coding Tech Breakthroughs This Week! \ud83d\udd25 Stay ahead of the curve with our cura\u2026\"\n\n\ud83d\udd25 Top 5 Developer & Coding Tech Breakthroughs This Week! \ud83d\udd25\n\nStay ahead of",
+          "score": 0.7339249796485379
+        },
+        {
+          "title": "What Are You Building This Week? A Look at Developer Projects and Priorities | LavX News",
+          "url": "https://news.lavx.hu/article/what-are-you-building-this-week-a-look-at-developer-projects-and-priorities",
+          "snippet": "What are you building this week? It's a simple question that opens up a fascinating window into the diverse world of software development and the varied priorities that drive programmers in their dail",
+          "score": 0.7287425052763576
+        },
+        {
+          "title": "Python\u2019s Game-Changer, AI\u2019s Big Letdown & Ada\u2019s Surprise Comeback \u2013 Programming News Roundup (July 23-24, 2025)",
+          "url": "https://ts2.tech/en/pythons-game-changer-ais-big-letdown-adas-surprise-comeback-programming-news-roundup-july-23-24-2025",
+          "snippet": "# Python\u2019s Game-Changer, AI\u2019s Big Letdown & Ada\u2019s Surprise Comeback \u2013 Programming News Roundup (July 23-24, 2025)\nThis week delivered a whirlwind of programming news \u2013 from a major Python update that ",
+          "score": 0.7254096634669283
+        },
+        {
+          "title": "Application Development and Automation Blog Posts | SAP Community",
+          "url": "https://community.sap.com/t5/application-development-and-automation-blog-posts/bg-p/application-developmentblog-board/label-name/programming%20models",
+          "snippet": "# What\u2019s New in SAP Build Q2 2025 - Release Highlights\nThis episode covers SAP CodeJams LATAM Wrap Up, ABAP CDS Release News 2408 \u2013 External Entities, TechEd Session Catalog is Live, SAP Open Source L",
+          "score": 0.7073402649689358
+        }
+      ]
+    },
+    {
+      "title": "\u2601\ufe0f Cloud & Infrastructure",
+      "summary": "The sources indicate several updates and features in Kubernetes. Kubernetes v1.37 has graduated the KubeletInUserNamespace feature to beta, introduced Dynamic Resource Allocation (DRA) Extended Resource support to GA, and added API support for horizontal autoscaling of workloads down to zero replicas. Platform9's latest release offers operational freedom with managed, multi-version Kubernetes, one-click cluster deployment across multiple clouds, enhanced observability and logging, and declarative clusters via GitOps ready APIs. Kubernetes 1.32 has improved Pod Scheduling performance and faster node startup times. The sources don't provide a definitive answer on specific dates or further details beyond what is mentioned.",
+      "items": [
+        {
+          "title": "DevOps updates: Kubernetes, GitHub Actions, Docker, Argo CD, Terraform, Prometheus, Grafana, Jenkins, Azure DevOps | Kiren Jayaprakash posted on the topic | LinkedIn",
+          "url": "https://www.linkedin.com/posts/kiren-jayaprakash_devops-kubernetes-cicd-activity-7397926369596362752-zzll",
+          "snippet": "# DevOps updates: Kubernetes, GitHub Actions, Docker, Argo CD, Terraform, Prometheus, Grafana, Jenkins, Azure DevOps\nBig news dropped across the entire DevOps landscape this week. From faster Kubernet",
+          "score": 0.8197491
+        },
+        {
+          "title": "DevOps Weekly Digest - Week 37, 2026",
+          "url": "https://devops-daily.com/news/2026-week-37",
+          "snippet": "# DevOps Weekly Digest - Week 37, 2026\n\u26a1 Curated updates from Kubernetes, cloud native tooling, CI/CD, IaC, observability, and security - handpicked for DevOps professionals!\n\nDevOps Weekly Digest - W",
+          "score": 0.8079591352017618
+        },
+        {
+          "title": "The Cloud Pod | Weekly AWS, Azure & GCP News Podcast",
+          "url": "https://www.thecloudpod.net",
+          "snippet": "381: Microsoft\u2019s Health Check Fails Its Own Physical, Takes Down 365 November 26, 202601:02:17 The Microsoft 365 outage root cause (thundering herds, gateway bug), plus ChatGPT Wallet, AWS Emulator, K",
+          "score": 0.7905303
+        },
+        {
+          "title": "Google Cloud Grew 82% Last Quarter. Azure Grew 43% and AWS Grew 37%. | The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/08/18/google-cloud-grew-82-last-quarter-azure-grew-43-and-aws-grew-37",
+          "snippet": "# Google Cloud Grew 82% Last Quarter. Azure Grew 43% and AWS Grew 37%.\n## Key Points\n- Google Cloud revenue climbed 82% year over year to $24.8 billion in the second quarter, accelerating from 63% gro",
+          "score": 0.7889713935683731
+        },
+        {
+          "title": "Weekly Cloud Provider News \u2013 AWS Perspective, Azure Cloud Resources, Google Cloud Monitoring, and Oracle E-Business Suite - Navisite",
+          "url": "https://www.navisite.com/blog/weekly-cloud-provider-news-aws-perspective-azure-cloud-resources-google-cloud-monitoring-and-oracle-e-business-suite",
+          "snippet": "# Weekly Cloud Provider News \u2013 AWS Perspective, Azure Cloud Resources, Google Cloud Monitoring, and Oracle E-Business Suite\n\nEach week, we highlight the latest news from the industry\u2019s top cloud provi",
+          "score": 0.7594117572917022
+        }
+      ]
+    },
+    {
+      "title": "\ud83d\ude80 Startups & Tech Industry",
+      "summary": "This week in tech, Apple unveiled its first foldable phone, the iPhone Duo, marking a significant shift in the smartphone market. The AI industry saw intense competition, with Nvidia acquiring Hugging Face for $12.9 billion and Anthropic securing $35 billion in compute capacity. Additionally, Microsoft announced a price hike for its 365 suite, and Netflix announced significant job cuts, reflecting broader economic shifts and the ongoing impact of AI on various sectors. Meanwhile, the tech sector showed resilience with a 2.5% rise in the Nasdaq, indicating a strong performance despite rising bond yields.",
+      "items": [
+        {
+          "title": "Ecosystem news \u00b7 Startup Schemes Playbook",
+          "url": "https://fritzhand.github.io/startup-india-guide/news.html",
+          "snippet": "TICE News Dec 19, 2026 India's $368 Million Funding Week Reveals a VC Shift Indian startup funding reached $368 million in a week as changing venture capital priorities favour deeptech, consumer brand",
+          "score": 0.8502201
+        },
+        {
+          "title": "Entrepreneur News | Startup Funding, Founder Stories & Innovation Updates",
+          "url": "https://entrepreneur.economictimes.indiatimes.com",
+          "snippet": "# Shoffr shuts cab operations in Delhi, Bengaluru; founder cites cash crunch, shareholder dispute\n## Funding\n### Meine Electric secures \u20b925 crore RDI support for iron-air battery\n*   ### Metafin raise",
+          "score": 0.8477407492772612
+        },
+        {
+          "title": "India\u2019s deep tech ambitions collide with its VCs\u2019 risk appetite | TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite?ref=getnews.me",
+          "snippet": "Chouhan\u2019s experience comes as fewer deep tech startups in India are securing their first investments. The number of deep tech startups receiving funding for the first time fell 53% to 84 in 2026, acco",
+          "score": 0.8371946093068697
+        },
+        {
+          "title": "Bengaluru tech startups raise $4.4 billion, outpace 5 rival cities combined",
+          "url": "https://www.moneycontrol.com/city/bengaluru-tech-startups-raise-4-4-billion-outpace-5-rival-cities-combined-article-14038259.html",
+          "snippet": "India's tech startups raised $10.3 billion in the first nine months of 2026, a 7% rise over the $9.7 billion raised in the same period last year and about 3% higher than the $10 billion recorded in 9M",
+          "score": 0.8350232088420397
+        },
+        {
+          "title": "Tech startup funding rises despite fewer deals | LinkedIn",
+          "url": "https://www.linkedin.com/news/story/tech-startup-funding-rises-despite-fewer-deals-8673713",
+          "snippet": "# Tech startup funding rises despite fewer deals\nTech startups in India raised $10.3 billion in the first nine months of 2026, up 7% from a year earlier, a latest Tracxn report reveals. However, fewer",
+          "score": 0.8336785521551245
+        }
+      ]
+    },
+    {
+      "title": "\ud83d\udcf1 Products & Gadgets",
+      "summary": "According to the sources, smartphone gadget reviews trending prominently include flagship models like the OPPO Find X10 Pro Max and the latest in foldable tech. Popular topics also involve comparisons between flagship and mid-range devices, with a focus on performance benchmarks, camera innovations, and exclusive features. Wearables like smartwatches and earbuds are also trending, emphasizing advanced health monitoring, battery life, and connectivity features. Additionally, there is a strong interest in AI-driven photography, mobile gaming benchmarks, and next-generation chipsets.",
+      "items": [
+        {
+          "title": "Launched This Week: Lava Shark 3, Milagrow Tyson Tablet, Gigabyte AORUS ARI, and 2 more top picks - India Today",
+          "url": "https://www.indiatoday.in/amp/technology/news/story/launched-this-week-lava-shark-3-milagrow-tyson-tablet-gigabyte-aorus-ari-and-2-more-top-picks-3068777-2026-12-25",
+          "snippet": "# Launched This Week: Lava Shark 3, Milagrow Tyson Tablet, Gigabyte AORUS ARI, and 2 more top picks\n## From budget 5G phones to large-screen TVs and air purifiers, the week before Christmas was full o",
+          "score": 0.7966091
+        },
+        {
+          "title": "New Gadget Launches This Week: Samsung, Acer, Dyson and Hisense Products",
+          "url": "https://www.thinkwithniche.com/blogs/news/new-gadget-launches-this-week-samsung-acer-dyson-and-hisense-products",
+          "snippet": "# New Gadget Launches This Week: Samsung, Acer, Dyson and Hisense Products\nNews Synopsis\n\nThis week\u2019s technology launches bring new AI-powered laptops, a MiniLED television, smart air purifiers, an ad",
+          "score": 0.7721838008395772
+        },
+        {
+          "title": "Apple Launched 5 New Products This Week: Here Are The Key Details",
+          "url": "https://www.news18.com/photogallery/tech/apple-launched-5-new-products-this-week-here-are-the-key-details-9945585.html",
+          "snippet": "# Apple Launched 5 New Products This Week: Here Are The Key Details\n## Apple did live up to its promise of a big week event where we saw more than a few products announced in the market.\n1/5\n\niPhone 1",
+          "score": 0.7538745945840429
+        },
+        {
+          "title": "Tech This Week: Fitbit unveils new models, Vivo V25 Pro launched and more - CNBC TV18",
+          "url": "https://www.cnbctv18.com/technology/tech-this-week-fitbit-unveils-new-models-vivo-v25-pro-launched-and-more-14597941.htm",
+          "snippet": "# Tech This Week: Fitbit unveils new models, Vivo V25 Pro launched and more\nCNBCTV18.com\n- Published OnAug 27, 2022 | 10:11 IST\n- Last Updated OnAug 27, 2022 | 10:11 IST\nTech This Week: Fitbit unveils",
+          "score": 0.750543549989691
+        },
+        {
+          "title": "This week, Google launched the Pixel 9a, Samsung gave us a launch date for One UI 7, and Pebble is back!",
+          "url": "https://tech.yahoo.com/phones/articles/week-google-launched-pixel-9a-090000935.html",
+          "snippet": "# This week, Google launched the Pixel 9a, Samsung gave us a launch date for One UI 7, and Pebble is back!\nThis week saw The Google Pixel 9a launch, the EU Commission dings Google Search and Google Pl",
+          "score": 0.7494485490195841
+        }
+      ]
+    },
+    {
+      "title": "\ud83c\udf93 Learning & Career",
+      "summary": "According to the sources, some trending free online courses in 2026 include \"Introduction to Artificial Intelligence\" on Coursera, \"Python for Everybody\" by the University of Michigan, and various courses on generative AI offered by SkillUp by Simplilearn. Additionally, Class Central lists thousands of free tech courses from major companies like Google, Microsoft, and Amazon, covering subjects such as AI, programming, and data science. These courses are designed to help individuals stay competitive in fast-changing industries.",
+      "items": [
+        {
+          "title": "Four Trends Shaping the Future of Tech Careers in 2025 \u2014 Build With PATH",
+          "url": "https://www.buildwithpath.org/education-corner/four-trends-shaping-tech-in-2025",
+          "snippet": "# Four Trends Shaping the Future of Tech Careers in 2025\n## Trend 1: AI Is Becoming a Baseline Skill, Not a Specialty\nAI is no longer a niche career track. It is becoming embedded across roles in engi",
+          "score": 0.83761996
+        },
+        {
+          "title": "Tech Career Decoded #16: Tech trends 2025",
+          "url": "https://www.linkedin.com/pulse/tech-career-decoded-16-6-technology-trends-watch-out-2025-krk9f",
+          "snippet": "# Tech Career Decoded #16: 6 technology trends to watch out for in 2025\n## 2025 technology trends based on expert insights\n\"By 2025, the top tech roles in demand are projected to be AI and Machine Lea",
+          "score": 0.8321002
+        },
+        {
+          "title": "Tech Job Market 2025: Latest Trends & High-Demand Careers",
+          "url": "https://www.interactive-cv.com/en/blog/tech-job-market-2025",
+          "snippet": "The tech job market 2025 presents unprecedented opportunities for job seekers and career changers. With 78 million net new jobs projected by 2030 according to the World Economic Forum, and software de",
+          "score": 0.8221891
+        },
+        {
+          "title": "Unlock Your Tech Career in 2025: Top Trends & In-Demand Skills",
+          "url": "https://www.oliverparks.com/technology/unlock-your-tech-career-navigating-the-top-trends-in-2025",
+          "snippet": "# Unlock Your Tech Career: Navigating the Top Trends in 2025\n## Hot Skills, High Demand: Where the Jobs Are\nThe demand for tech talent remains strong, but certain skills are particularly sought after.",
+          "score": 0.81508535
+        },
+        {
+          "title": "The Ultimate Guide to Technology Careers (2025 Edition)",
+          "url": "https://www.linkedin.com/pulse/ultimate-guide-technology-careers-2025-edition-muhammad-usama-intezar-qdnmf",
+          "snippet": "# The Ultimate Guide to Technology Careers (2025 Edition)\n## Current Technology Trends in 2025\n<!--THE END-->\ncompanies are adopting zero-trust security architectures and advanced threat detection too",
+          "score": 0.81375694
+        }
+      ]
+    }
+  ]
+}
